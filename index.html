@@ -301,6 +301,25 @@
   footer hr{border:none;border-top:1px solid rgba(233,239,230,.15);margin:44px 0 28px}
   footer .disclaimer{font-size:.85rem;color:#A9BAA5;max-width:880px;line-height:1.7}
   footer .copy{margin-top:24px;font-size:.82rem;color:#93A690}
+  .visually-hidden:where(:not(:focus-within, :active)){
+    position:absolute!important;clip-path:inset(50%)!important;overflow:hidden!important;
+    width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;
+    border:0!important;white-space:nowrap!important;
+  }
+  .icone-svg{display:inline-block;flex:none;vertical-align:middle}
+  footer .rodape-credito{
+    position:relative;display:inline-flex;align-items:center;gap:.35rem;
+    margin-top:18px;font-size:.82rem;color:#93A690;white-space:nowrap;
+  }
+  footer .rodape-coracao{color:var(--terracotta);display:inline-block}
+  footer .rodape-credito a{
+    color:#E9EFE6;font-weight:500;text-decoration:underline;
+    text-decoration-color:var(--terracotta);text-underline-offset:3px;
+  }
+  footer .rodape-credito a:hover{color:#fff}
+  footer .rodape-credito a:focus-visible{
+    outline:2px solid var(--sage);outline-offset:3px;border-radius:2px;
+  }
 
   /* WhatsApp flutuante */
   .wa-float{
@@ -559,6 +578,9 @@
     <hr>
     <p class="disclaimer">Este site tem caráter exclusivamente informativo e não substitui consulta psicológica ou atendimento de urgência. Em caso de crise, ligue <strong style="color:#E9EFE6">188</strong> (CVV – Centro de Valorização da Vida) ou procure o serviço de emergência mais próximo.</p>
     <p class="copy">© 2026 Ana Júlia Pinheiro — Psicóloga CRP/PR 08/41176. Todos os direitos reservados.</p>
+    <p class="rodape-credito">
+      Feito com <svg class="icone-svg rodape-coracao" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span class="visually-hidden">amor</span> por <a href="https://enderson.dev" target="_blank" rel="noopener noreferrer">enderson.dev</a>
+    </p>
   </div>
 </footer>
 
